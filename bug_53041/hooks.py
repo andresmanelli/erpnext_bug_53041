@@ -21,6 +21,10 @@ app_license = "mit"
 # 	}
 # ]
 
+fixtures = [
+	{"dt": "Item", "prefix": "700"},
+]
+
 # Includes in <head>
 # ------------------
 
